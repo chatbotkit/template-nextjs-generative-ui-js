@@ -16,6 +16,16 @@ const config = [
       'react-hooks/use-memo': 'off',
     },
   },
+  {
+    files: ['**/*.js', '**/*.jsx', '**/*.mjs', '**/*.cjs'],
+    rules: {
+      'no-dupe-args': 'error',
+      'no-dupe-class-members': 'error',
+      'no-dupe-else-if': 'error',
+      'no-dupe-keys': 'error',
+      'no-duplicate-case': 'error',
+    },
+  },
 ]
 
 export default config
